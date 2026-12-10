@@ -63,6 +63,7 @@
 ## Array
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/Aswanth-18/LeetCode/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/Aswanth-18/LeetCode/tree/master/0036-valid-sudoku) |
 | [0048-rotate-image](https://github.com/Aswanth-18/LeetCode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Aswanth-18/LeetCode/tree/master/0054-spiral-matrix) |
@@ -154,6 +155,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/Aswanth-18/LeetCode/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/Aswanth-18/LeetCode/tree/master/0069-sqrtx) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Aswanth-18/LeetCode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0374-guess-number-higher-or-lower](https://github.com/Aswanth-18/LeetCode/tree/master/0374-guess-number-higher-or-lower) |
