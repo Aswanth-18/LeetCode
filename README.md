@@ -158,6 +158,7 @@
 | [0035-search-insert-position](https://github.com/Aswanth-18/LeetCode/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/Aswanth-18/LeetCode/tree/master/0069-sqrtx) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Aswanth-18/LeetCode/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0278-first-bad-version](https://github.com/Aswanth-18/LeetCode/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/Aswanth-18/LeetCode/tree/master/0374-guess-number-higher-or-lower) |
 | [0493-reverse-pairs](https://github.com/Aswanth-18/LeetCode/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Aswanth-18/LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
@@ -240,6 +241,7 @@
 ## Interactive
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Aswanth-18/LeetCode/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/Aswanth-18/LeetCode/tree/master/0374-guess-number-higher-or-lower) |
 ## Backtracking
 |  |
