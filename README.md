@@ -19,6 +19,7 @@
 | [0038-count-and-say](https://github.com/Aswanth-18/LeetCode/tree/master/0038-count-and-say) |
 | [0067-add-binary](https://github.com/Aswanth-18/LeetCode/tree/master/0067-add-binary) |
 | [0151-reverse-words-in-a-string](https://github.com/Aswanth-18/LeetCode/tree/master/0151-reverse-words-in-a-string) |
+| [0224-basic-calculator](https://github.com/Aswanth-18/LeetCode/tree/master/0224-basic-calculator) |
 | [0771-jewels-and-stones](https://github.com/Aswanth-18/LeetCode/tree/master/0771-jewels-and-stones) |
 | [0856-score-of-parentheses](https://github.com/Aswanth-18/LeetCode/tree/master/0856-score-of-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/Aswanth-18/LeetCode/tree/master/1021-remove-outermost-parentheses) |
@@ -34,6 +35,7 @@
 | [0070-climbing-stairs](https://github.com/Aswanth-18/LeetCode/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Aswanth-18/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0204-count-primes](https://github.com/Aswanth-18/LeetCode/tree/master/0204-count-primes) |
+| [0224-basic-calculator](https://github.com/Aswanth-18/LeetCode/tree/master/0224-basic-calculator) |
 | [1952-three-divisors](https://github.com/Aswanth-18/LeetCode/tree/master/1952-three-divisors) |
 ## Dynamic Programming
 |  |
@@ -126,6 +128,7 @@
 | [0032-longest-valid-parentheses](https://github.com/Aswanth-18/LeetCode/tree/master/0032-longest-valid-parentheses) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Aswanth-18/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/Aswanth-18/LeetCode/tree/master/0155-min-stack) |
+| [0224-basic-calculator](https://github.com/Aswanth-18/LeetCode/tree/master/0224-basic-calculator) |
 | [0225-implement-stack-using-queues](https://github.com/Aswanth-18/LeetCode/tree/master/0225-implement-stack-using-queues) |
 | [0496-next-greater-element-i](https://github.com/Aswanth-18/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/Aswanth-18/LeetCode/tree/master/0739-daily-temperatures) |
@@ -263,4 +266,8 @@
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Aswanth-18/LeetCode/tree/master/0204-count-primes) |
+## Recursion
+|  |
+| ------- |
+| [0224-basic-calculator](https://github.com/Aswanth-18/LeetCode/tree/master/0224-basic-calculator) |
 <!---LeetCode Topics End-->
