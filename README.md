@@ -95,6 +95,7 @@
 | [0540-single-element-in-a-sorted-array](https://github.com/Aswanth-18/LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0739-daily-temperatures](https://github.com/Aswanth-18/LeetCode/tree/master/0739-daily-temperatures) |
 | [0994-rotting-oranges](https://github.com/Aswanth-18/LeetCode/tree/master/0994-rotting-oranges) |
+| [3074-apple-redistribution-into-boxes](https://github.com/Aswanth-18/LeetCode/tree/master/3074-apple-redistribution-into-boxes) |
 ## Matrix
 |  |
 | ------- |
@@ -121,6 +122,7 @@
 | [0148-sort-list](https://github.com/Aswanth-18/LeetCode/tree/master/0148-sort-list) |
 | [0164-maximum-gap](https://github.com/Aswanth-18/LeetCode/tree/master/0164-maximum-gap) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Aswanth-18/LeetCode/tree/master/0442-find-all-duplicates-in-an-array) |
+| [3074-apple-redistribution-into-boxes](https://github.com/Aswanth-18/LeetCode/tree/master/3074-apple-redistribution-into-boxes) |
 ## Merge Sort
 |  |
 | ------- |
@@ -168,6 +170,7 @@
 | ------- |
 | [0134-gas-station](https://github.com/Aswanth-18/LeetCode/tree/master/0134-gas-station) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Aswanth-18/LeetCode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [3074-apple-redistribution-into-boxes](https://github.com/Aswanth-18/LeetCode/tree/master/3074-apple-redistribution-into-boxes) |
 ## Binary Search
 |  |
 | ------- |
