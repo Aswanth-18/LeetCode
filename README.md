@@ -6,6 +6,7 @@
 | ------- |
 | [0036-valid-sudoku](https://github.com/Aswanth-18/LeetCode/tree/master/0036-valid-sudoku) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Aswanth-18/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
+| [0202-happy-number](https://github.com/Aswanth-18/LeetCode/tree/master/0202-happy-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Aswanth-18/LeetCode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/Aswanth-18/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0771-jewels-and-stones](https://github.com/Aswanth-18/LeetCode/tree/master/0771-jewels-and-stones) |
@@ -35,6 +36,7 @@
 | [0069-sqrtx](https://github.com/Aswanth-18/LeetCode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/Aswanth-18/LeetCode/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Aswanth-18/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0202-happy-number](https://github.com/Aswanth-18/LeetCode/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/Aswanth-18/LeetCode/tree/master/0204-count-primes) |
 | [0224-basic-calculator](https://github.com/Aswanth-18/LeetCode/tree/master/0224-basic-calculator) |
 | [1952-three-divisors](https://github.com/Aswanth-18/LeetCode/tree/master/1952-three-divisors) |
@@ -67,6 +69,7 @@
 | [0151-reverse-words-in-a-string](https://github.com/Aswanth-18/LeetCode/tree/master/0151-reverse-words-in-a-string) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Aswanth-18/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Aswanth-18/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0202-happy-number](https://github.com/Aswanth-18/LeetCode/tree/master/0202-happy-number) |
 ## Array
 |  |
 | ------- |
@@ -282,4 +285,8 @@
 |  |
 | ------- |
 | [0224-basic-calculator](https://github.com/Aswanth-18/LeetCode/tree/master/0224-basic-calculator) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/Aswanth-18/LeetCode/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
