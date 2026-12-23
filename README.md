@@ -10,6 +10,7 @@
 | [0442-find-all-duplicates-in-an-array](https://github.com/Aswanth-18/LeetCode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/Aswanth-18/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0771-jewels-and-stones](https://github.com/Aswanth-18/LeetCode/tree/master/0771-jewels-and-stones) |
+| [2262-total-appeal-of-a-string](https://github.com/Aswanth-18/LeetCode/tree/master/2262-total-appeal-of-a-string) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/Aswanth-18/LeetCode/tree/master/3120-count-the-number-of-special-characters-i) |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/Aswanth-18/LeetCode/tree/master/3121-count-the-number-of-special-characters-ii) |
 ## String
@@ -27,6 +28,7 @@
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/Aswanth-18/LeetCode/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Aswanth-18/LeetCode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Aswanth-18/LeetCode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [2262-total-appeal-of-a-string](https://github.com/Aswanth-18/LeetCode/tree/master/2262-total-appeal-of-a-string) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/Aswanth-18/LeetCode/tree/master/3120-count-the-number-of-special-characters-i) |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/Aswanth-18/LeetCode/tree/master/3121-count-the-number-of-special-characters-ii) |
 ## Math
@@ -49,6 +51,7 @@
 | [0070-climbing-stairs](https://github.com/Aswanth-18/LeetCode/tree/master/0070-climbing-stairs) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/Aswanth-18/LeetCode/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0152-maximum-product-subarray](https://github.com/Aswanth-18/LeetCode/tree/master/0152-maximum-product-subarray) |
+| [2262-total-appeal-of-a-string](https://github.com/Aswanth-18/LeetCode/tree/master/2262-total-appeal-of-a-string) |
 ## Memoization
 |  |
 | ------- |
