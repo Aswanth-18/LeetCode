@@ -105,6 +105,7 @@
 | [0498-diagonal-traverse](https://github.com/Aswanth-18/LeetCode/tree/master/0498-diagonal-traverse) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Aswanth-18/LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0739-daily-temperatures](https://github.com/Aswanth-18/LeetCode/tree/master/0739-daily-temperatures) |
+| [0852-peak-index-in-a-mountain-array](https://github.com/Aswanth-18/LeetCode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0994-rotting-oranges](https://github.com/Aswanth-18/LeetCode/tree/master/0994-rotting-oranges) |
 | [3074-apple-redistribution-into-boxes](https://github.com/Aswanth-18/LeetCode/tree/master/3074-apple-redistribution-into-boxes) |
 ## Matrix
@@ -198,6 +199,7 @@
 | [0374-guess-number-higher-or-lower](https://github.com/Aswanth-18/LeetCode/tree/master/0374-guess-number-higher-or-lower) |
 | [0493-reverse-pairs](https://github.com/Aswanth-18/LeetCode/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Aswanth-18/LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
+| [0852-peak-index-in-a-mountain-array](https://github.com/Aswanth-18/LeetCode/tree/master/0852-peak-index-in-a-mountain-array) |
 ## Binary Indexed Tree
 |  |
 | ------- |
@@ -304,4 +306,8 @@
 |  |
 | ------- |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Aswanth-18/LeetCode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+## Ternary Search
+|  |
+| ------- |
+| [0852-peak-index-in-a-mountain-array](https://github.com/Aswanth-18/LeetCode/tree/master/0852-peak-index-in-a-mountain-array) |
 <!---LeetCode Topics End-->
