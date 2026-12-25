@@ -42,6 +42,7 @@
 | [0202-happy-number](https://github.com/Aswanth-18/LeetCode/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/Aswanth-18/LeetCode/tree/master/0204-count-primes) |
 | [0224-basic-calculator](https://github.com/Aswanth-18/LeetCode/tree/master/0224-basic-calculator) |
+| [0672-bulb-switcher-ii](https://github.com/Aswanth-18/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [1952-three-divisors](https://github.com/Aswanth-18/LeetCode/tree/master/1952-three-divisors) |
 ## Dynamic Programming
 |  |
@@ -236,6 +237,7 @@
 | [0090-subsets-ii](https://github.com/Aswanth-18/LeetCode/tree/master/0090-subsets-ii) |
 | [0137-single-number-ii](https://github.com/Aswanth-18/LeetCode/tree/master/0137-single-number-ii) |
 | [0461-hamming-distance](https://github.com/Aswanth-18/LeetCode/tree/master/0461-hamming-distance) |
+| [0672-bulb-switcher-ii](https://github.com/Aswanth-18/LeetCode/tree/master/0672-bulb-switcher-ii) |
 ## Enumeration
 |  |
 | ------- |
@@ -259,6 +261,7 @@
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Aswanth-18/LeetCode/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Aswanth-18/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [0994-rotting-oranges](https://github.com/Aswanth-18/LeetCode/tree/master/0994-rotting-oranges) |
 ## Tree
 |  |
@@ -268,6 +271,7 @@
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Aswanth-18/LeetCode/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Aswanth-18/LeetCode/tree/master/0672-bulb-switcher-ii) |
 ## Binary Tree
 |  |
 | ------- |
