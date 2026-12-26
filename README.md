@@ -13,6 +13,7 @@
 | [2262-total-appeal-of-a-string](https://github.com/Aswanth-18/LeetCode/tree/master/2262-total-appeal-of-a-string) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/Aswanth-18/LeetCode/tree/master/3120-count-the-number-of-special-characters-i) |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/Aswanth-18/LeetCode/tree/master/3121-count-the-number-of-special-characters-ii) |
+| [3842-toggle-light-bulbs](https://github.com/Aswanth-18/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -109,6 +110,7 @@
 | [0852-peak-index-in-a-mountain-array](https://github.com/Aswanth-18/LeetCode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0994-rotting-oranges](https://github.com/Aswanth-18/LeetCode/tree/master/0994-rotting-oranges) |
 | [3074-apple-redistribution-into-boxes](https://github.com/Aswanth-18/LeetCode/tree/master/3074-apple-redistribution-into-boxes) |
+| [3842-toggle-light-bulbs](https://github.com/Aswanth-18/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Matrix
 |  |
 | ------- |
@@ -124,6 +126,7 @@
 | [0054-spiral-matrix](https://github.com/Aswanth-18/LeetCode/tree/master/0054-spiral-matrix) |
 | [0067-add-binary](https://github.com/Aswanth-18/LeetCode/tree/master/0067-add-binary) |
 | [0498-diagonal-traverse](https://github.com/Aswanth-18/LeetCode/tree/master/0498-diagonal-traverse) |
+| [3842-toggle-light-bulbs](https://github.com/Aswanth-18/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -138,6 +141,7 @@
 | [0164-maximum-gap](https://github.com/Aswanth-18/LeetCode/tree/master/0164-maximum-gap) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Aswanth-18/LeetCode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [3074-apple-redistribution-into-boxes](https://github.com/Aswanth-18/LeetCode/tree/master/3074-apple-redistribution-into-boxes) |
+| [3842-toggle-light-bulbs](https://github.com/Aswanth-18/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Merge Sort
 |  |
 | ------- |
