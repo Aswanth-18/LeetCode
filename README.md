@@ -32,6 +32,7 @@
 | [2262-total-appeal-of-a-string](https://github.com/Aswanth-18/LeetCode/tree/master/2262-total-appeal-of-a-string) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/Aswanth-18/LeetCode/tree/master/3120-count-the-number-of-special-characters-i) |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/Aswanth-18/LeetCode/tree/master/3121-count-the-number-of-special-characters-ii) |
+| [3894-traffic-signal-color](https://github.com/Aswanth-18/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
 | ------- |
@@ -45,6 +46,7 @@
 | [0224-basic-calculator](https://github.com/Aswanth-18/LeetCode/tree/master/0224-basic-calculator) |
 | [0672-bulb-switcher-ii](https://github.com/Aswanth-18/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [1952-three-divisors](https://github.com/Aswanth-18/LeetCode/tree/master/1952-three-divisors) |
+| [3894-traffic-signal-color](https://github.com/Aswanth-18/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -127,6 +129,7 @@
 | [0067-add-binary](https://github.com/Aswanth-18/LeetCode/tree/master/0067-add-binary) |
 | [0498-diagonal-traverse](https://github.com/Aswanth-18/LeetCode/tree/master/0498-diagonal-traverse) |
 | [3842-toggle-light-bulbs](https://github.com/Aswanth-18/LeetCode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Aswanth-18/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
 |  |
 | ------- |
