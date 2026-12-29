@@ -111,6 +111,7 @@
 | [0739-daily-temperatures](https://github.com/Aswanth-18/LeetCode/tree/master/0739-daily-temperatures) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Aswanth-18/LeetCode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0994-rotting-oranges](https://github.com/Aswanth-18/LeetCode/tree/master/0994-rotting-oranges) |
+| [2454-next-greater-element-iv](https://github.com/Aswanth-18/LeetCode/tree/master/2454-next-greater-element-iv) |
 | [3074-apple-redistribution-into-boxes](https://github.com/Aswanth-18/LeetCode/tree/master/3074-apple-redistribution-into-boxes) |
 | [3842-toggle-light-bulbs](https://github.com/Aswanth-18/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Matrix
@@ -143,6 +144,7 @@
 | [0148-sort-list](https://github.com/Aswanth-18/LeetCode/tree/master/0148-sort-list) |
 | [0164-maximum-gap](https://github.com/Aswanth-18/LeetCode/tree/master/0164-maximum-gap) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Aswanth-18/LeetCode/tree/master/0442-find-all-duplicates-in-an-array) |
+| [2454-next-greater-element-iv](https://github.com/Aswanth-18/LeetCode/tree/master/2454-next-greater-element-iv) |
 | [3074-apple-redistribution-into-boxes](https://github.com/Aswanth-18/LeetCode/tree/master/3074-apple-redistribution-into-boxes) |
 | [3842-toggle-light-bulbs](https://github.com/Aswanth-18/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Merge Sort
@@ -165,6 +167,7 @@
 | [1021-remove-outermost-parentheses](https://github.com/Aswanth-18/LeetCode/tree/master/1021-remove-outermost-parentheses) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/Aswanth-18/LeetCode/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Aswanth-18/LeetCode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [2454-next-greater-element-iv](https://github.com/Aswanth-18/LeetCode/tree/master/2454-next-greater-element-iv) |
 ## Design
 |  |
 | ------- |
@@ -187,6 +190,7 @@
 | ------- |
 | [0496-next-greater-element-i](https://github.com/Aswanth-18/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/Aswanth-18/LeetCode/tree/master/0739-daily-temperatures) |
+| [2454-next-greater-element-iv](https://github.com/Aswanth-18/LeetCode/tree/master/2454-next-greater-element-iv) |
 ## Greedy
 |  |
 | ------- |
@@ -208,6 +212,7 @@
 | [0493-reverse-pairs](https://github.com/Aswanth-18/LeetCode/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Aswanth-18/LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Aswanth-18/LeetCode/tree/master/0852-peak-index-in-a-mountain-array) |
+| [2454-next-greater-element-iv](https://github.com/Aswanth-18/LeetCode/tree/master/2454-next-greater-element-iv) |
 ## Binary Indexed Tree
 |  |
 | ------- |
@@ -321,4 +326,8 @@
 |  |
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Aswanth-18/LeetCode/tree/master/0852-peak-index-in-a-mountain-array) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [2454-next-greater-element-iv](https://github.com/Aswanth-18/LeetCode/tree/master/2454-next-greater-element-iv) |
 <!---LeetCode Topics End-->
